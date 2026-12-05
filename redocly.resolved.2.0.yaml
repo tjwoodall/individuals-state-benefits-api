@@ -127,6 +127,7 @@ paths:
             example: true
           required: false
       requestBody:
+        required: true
         content:
           application/json:
             schema:
@@ -898,6 +899,7 @@ paths:
           schema: *ref_9
           required: false
       requestBody:
+        required: true
         content:
           application/json:
             schema:
@@ -1454,6 +1456,7 @@ paths:
           schema: *ref_33
           required: false
       requestBody:
+        required: true
         content:
           application/json:
             schema:
